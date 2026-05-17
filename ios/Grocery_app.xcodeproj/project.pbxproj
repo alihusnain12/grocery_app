@@ -7,23 +7,70 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		0550476585D34C22A12FB790 /* cake.png in Resources */ = {isa = PBXBuildFile; fileRef = F16DBBAD2F4A41F9BD99381F /* cake.png */; };
 		0C80B921A6F3F58F76C31292 /* libPods-Grocery_app.a in Frameworks */ = {isa = PBXBuildFile; fileRef = 5DCACB8F33CDC322A6C60F78 /* libPods-Grocery_app.a */; };
 		13B07FBF1A68108700A75B9A /* Images.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 13B07FB51A68108700A75B9A /* Images.xcassets */; };
+		216B1277297B4647B0830CD2 /* Montserrat-Bold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D5BDE55477114E57AD69142E /* Montserrat-Bold.ttf */; };
+		250E4BA087604D81986DFEB1 /* Montserrat-BlackItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = E4DB8D511D1A402EA6F5B2E4 /* Montserrat-BlackItalic.ttf */; };
+		2D354F0A330743D180145320 /* Montserrat-LightItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = ECD63C66E49540F7B39EA12C /* Montserrat-LightItalic.ttf */; };
+		3024778129ED472B9F34AA69 /* coffe.png in Resources */ = {isa = PBXBuildFile; fileRef = 2AB117D00F4B4518A4054198 /* coffe.png */; };
+		3B17E14D4B3D4B3A9B05DA1B /* Montserrat-ExtraLightItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D9279BDA9DF646709B69F257 /* Montserrat-ExtraLightItalic.ttf */; };
+		417CC8EBF92F44948A8754D8 /* Montserrat-Light.ttf in Resources */ = {isa = PBXBuildFile; fileRef = FBB7D7D395C54349B68BD363 /* Montserrat-Light.ttf */; };
+		42E487E2919A4AA5BDF059FD /* Montserrat-ExtraLight.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 5D16FF4AA7CF45B9BFE934DA /* Montserrat-ExtraLight.ttf */; };
+		4D7913093A1B46658A517A2C /* splashIcon.png in Resources */ = {isa = PBXBuildFile; fileRef = 5D8891EF39F34FB4A92EE8FF /* splashIcon.png */; };
+		5A6454547F8C4739866182AA /* Montserrat-SemiBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 423EE7E64BD64F2F9AA9D883 /* Montserrat-SemiBold.ttf */; };
+		60E49DC369604664A487BE9A /* Montserrat-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 21059216F1BF41D7B628CB4E /* Montserrat-Regular.ttf */; };
+		65DB917F75C54491BD9255A3 /* Montserrat-ExtraBoldItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 4C77F4E7B53C48D4BCAB8588 /* Montserrat-ExtraBoldItalic.ttf */; };
 		761780ED2CA45674006654EE /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 761780EC2CA45674006654EE /* AppDelegate.swift */; };
+		76C101DFC8BA4E5BB9FAC531 /* pizza.png in Resources */ = {isa = PBXBuildFile; fileRef = 9E160D5F490148909142B889 /* pizza.png */; };
+		7EBEA6C342F14CD49F2DFB3B /* Montserrat-ExtraBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = C8300E04B4244080BAB74E67 /* Montserrat-ExtraBold.ttf */; };
 		81AB9BB82411601600AC10FF /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 81AB9BB72411601600AC10FF /* LaunchScreen.storyboard */; };
+		8310A47B18F343D2AD7812A7 /* index.tsx in Resources */ = {isa = PBXBuildFile; fileRef = FA10FB40090C4E9994D1B191 /* index.tsx */; };
+		8C722763490E4BB6BBC7AD80 /* Montserrat-Thin.ttf in Resources */ = {isa = PBXBuildFile; fileRef = CB464C590F3C4F9884BECE02 /* Montserrat-Thin.ttf */; };
+		A3C978E3346C445C04B61569 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 13B07FB81A68108700A75B9A /* PrivacyInfo.xcprivacy */; };
+		C7B9974BF70F46CCA8AD9C29 /* Montserrat-Medium.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 9894F77C36AC48798A7CC19D /* Montserrat-Medium.ttf */; };
+		CF301331539C475A9772C0C3 /* Montserrat-MediumItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 04BCA558DA2D49E0922D9247 /* Montserrat-MediumItalic.ttf */; };
+		CF70D6F428EA4432BAFCF47B /* Montserrat-SemiBoldItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D31995E197FB4B5BB22367B1 /* Montserrat-SemiBoldItalic.ttf */; };
+		DD81C0393D4347D8868311C7 /* Montserrat-Black.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 1C1F0DD67A24439B8CBC446F /* Montserrat-Black.ttf */; };
+		E21ED5F785A74943B5675920 /* Montserrat-BoldItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 9BC96496B12142448ECA1B95 /* Montserrat-BoldItalic.ttf */; };
+		FA7A8C35B230424FAD570DC7 /* Montserrat-Italic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 5B774D5A57E74AEE8A7F2410 /* Montserrat-Italic.ttf */; };
+		FB1DB0803D2941B18C33F5BD /* Montserrat-ThinItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 18FC5A9F6DB346E99085D601 /* Montserrat-ThinItalic.ttf */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
+		04BCA558DA2D49E0922D9247 /* Montserrat-MediumItalic.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = undefined; includeInIndex = 0; lastKnownFileType = unknown; name = "Montserrat-MediumItalic.ttf"; path = "../src/assets/fonts/Montserrat-MediumItalic.ttf"; sourceTree = "<group>"; };
 		13B07F961A680F5B00A75B9A /* Grocery_app.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Grocery_app.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		13B07FB51A68108700A75B9A /* Images.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; name = Images.xcassets; path = Grocery_app/Images.xcassets; sourceTree = "<group>"; };
 		13B07FB61A68108700A75B9A /* Info.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; name = Info.plist; path = Grocery_app/Info.plist; sourceTree = "<group>"; };
 		13B07FB81A68108700A75B9A /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; name = PrivacyInfo.xcprivacy; path = Grocery_app/PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		18FC5A9F6DB346E99085D601 /* Montserrat-ThinItalic.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = undefined; includeInIndex = 0; lastKnownFileType = unknown; name = "Montserrat-ThinItalic.ttf"; path = "../src/assets/fonts/Montserrat-ThinItalic.ttf"; sourceTree = "<group>"; };
+		1C1F0DD67A24439B8CBC446F /* Montserrat-Black.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = undefined; includeInIndex = 0; lastKnownFileType = unknown; name = "Montserrat-Black.ttf"; path = "../src/assets/fonts/Montserrat-Black.ttf"; sourceTree = "<group>"; };
+		21059216F1BF41D7B628CB4E /* Montserrat-Regular.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = undefined; includeInIndex = 0; lastKnownFileType = unknown; name = "Montserrat-Regular.ttf"; path = "../src/assets/fonts/Montserrat-Regular.ttf"; sourceTree = "<group>"; };
+		2AB117D00F4B4518A4054198 /* coffe.png */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = undefined; includeInIndex = 0; lastKnownFileType = unknown; name = coffe.png; path = ../src/assets/images/coffe.png; sourceTree = "<group>"; };
 		3B4392A12AC88292D35C810B /* Pods-Grocery_app.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Grocery_app.debug.xcconfig"; path = "Target Support Files/Pods-Grocery_app/Pods-Grocery_app.debug.xcconfig"; sourceTree = "<group>"; };
+		423EE7E64BD64F2F9AA9D883 /* Montserrat-SemiBold.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = undefined; includeInIndex = 0; lastKnownFileType = unknown; name = "Montserrat-SemiBold.ttf"; path = "../src/assets/fonts/Montserrat-SemiBold.ttf"; sourceTree = "<group>"; };
+		4C77F4E7B53C48D4BCAB8588 /* Montserrat-ExtraBoldItalic.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = undefined; includeInIndex = 0; lastKnownFileType = unknown; name = "Montserrat-ExtraBoldItalic.ttf"; path = "../src/assets/fonts/Montserrat-ExtraBoldItalic.ttf"; sourceTree = "<group>"; };
 		5709B34CF0A7D63546082F79 /* Pods-Grocery_app.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Grocery_app.release.xcconfig"; path = "Target Support Files/Pods-Grocery_app/Pods-Grocery_app.release.xcconfig"; sourceTree = "<group>"; };
+		5B774D5A57E74AEE8A7F2410 /* Montserrat-Italic.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = undefined; includeInIndex = 0; lastKnownFileType = unknown; name = "Montserrat-Italic.ttf"; path = "../src/assets/fonts/Montserrat-Italic.ttf"; sourceTree = "<group>"; };
+		5D16FF4AA7CF45B9BFE934DA /* Montserrat-ExtraLight.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = undefined; includeInIndex = 0; lastKnownFileType = unknown; name = "Montserrat-ExtraLight.ttf"; path = "../src/assets/fonts/Montserrat-ExtraLight.ttf"; sourceTree = "<group>"; };
+		5D8891EF39F34FB4A92EE8FF /* splashIcon.png */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = undefined; includeInIndex = 0; lastKnownFileType = unknown; name = splashIcon.png; path = ../src/assets/images/splashIcon.png; sourceTree = "<group>"; };
 		5DCACB8F33CDC322A6C60F78 /* libPods-Grocery_app.a */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; path = "libPods-Grocery_app.a"; sourceTree = BUILT_PRODUCTS_DIR; };
 		761780EC2CA45674006654EE /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = AppDelegate.swift; path = Grocery_app/AppDelegate.swift; sourceTree = "<group>"; };
 		81AB9BB72411601600AC10FF /* LaunchScreen.storyboard */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.storyboard; name = LaunchScreen.storyboard; path = Grocery_app/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		9894F77C36AC48798A7CC19D /* Montserrat-Medium.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = undefined; includeInIndex = 0; lastKnownFileType = unknown; name = "Montserrat-Medium.ttf"; path = "../src/assets/fonts/Montserrat-Medium.ttf"; sourceTree = "<group>"; };
+		9BC96496B12142448ECA1B95 /* Montserrat-BoldItalic.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = undefined; includeInIndex = 0; lastKnownFileType = unknown; name = "Montserrat-BoldItalic.ttf"; path = "../src/assets/fonts/Montserrat-BoldItalic.ttf"; sourceTree = "<group>"; };
+		9E160D5F490148909142B889 /* pizza.png */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = undefined; includeInIndex = 0; lastKnownFileType = unknown; name = pizza.png; path = ../src/assets/images/pizza.png; sourceTree = "<group>"; };
+		C8300E04B4244080BAB74E67 /* Montserrat-ExtraBold.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = undefined; includeInIndex = 0; lastKnownFileType = unknown; name = "Montserrat-ExtraBold.ttf"; path = "../src/assets/fonts/Montserrat-ExtraBold.ttf"; sourceTree = "<group>"; };
+		CB464C590F3C4F9884BECE02 /* Montserrat-Thin.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = undefined; includeInIndex = 0; lastKnownFileType = unknown; name = "Montserrat-Thin.ttf"; path = "../src/assets/fonts/Montserrat-Thin.ttf"; sourceTree = "<group>"; };
+		D31995E197FB4B5BB22367B1 /* Montserrat-SemiBoldItalic.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = undefined; includeInIndex = 0; lastKnownFileType = unknown; name = "Montserrat-SemiBoldItalic.ttf"; path = "../src/assets/fonts/Montserrat-SemiBoldItalic.ttf"; sourceTree = "<group>"; };
+		D5BDE55477114E57AD69142E /* Montserrat-Bold.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = undefined; includeInIndex = 0; lastKnownFileType = unknown; name = "Montserrat-Bold.ttf"; path = "../src/assets/fonts/Montserrat-Bold.ttf"; sourceTree = "<group>"; };
+		D9279BDA9DF646709B69F257 /* Montserrat-ExtraLightItalic.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = undefined; includeInIndex = 0; lastKnownFileType = unknown; name = "Montserrat-ExtraLightItalic.ttf"; path = "../src/assets/fonts/Montserrat-ExtraLightItalic.ttf"; sourceTree = "<group>"; };
+		E4DB8D511D1A402EA6F5B2E4 /* Montserrat-BlackItalic.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = undefined; includeInIndex = 0; lastKnownFileType = unknown; name = "Montserrat-BlackItalic.ttf"; path = "../src/assets/fonts/Montserrat-BlackItalic.ttf"; sourceTree = "<group>"; };
+		ECD63C66E49540F7B39EA12C /* Montserrat-LightItalic.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = undefined; includeInIndex = 0; lastKnownFileType = unknown; name = "Montserrat-LightItalic.ttf"; path = "../src/assets/fonts/Montserrat-LightItalic.ttf"; sourceTree = "<group>"; };
 		ED297162215061F000B7C4FE /* JavaScriptCore.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = JavaScriptCore.framework; path = System/Library/Frameworks/JavaScriptCore.framework; sourceTree = SDKROOT; };
+		F16DBBAD2F4A41F9BD99381F /* cake.png */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = undefined; includeInIndex = 0; lastKnownFileType = unknown; name = cake.png; path = ../src/assets/images/cake.png; sourceTree = "<group>"; };
+		FA10FB40090C4E9994D1B191 /* index.tsx */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = undefined; includeInIndex = 0; lastKnownFileType = unknown; name = index.tsx; path = ../src/assets/fonts/index.tsx; sourceTree = "<group>"; };
+		FBB7D7D395C54349B68BD363 /* Montserrat-Light.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = undefined; includeInIndex = 0; lastKnownFileType = unknown; name = "Montserrat-Light.ttf"; path = "../src/assets/fonts/Montserrat-Light.ttf"; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -74,6 +121,7 @@
 				83CBBA001A601CBA00E9B192 /* Products */,
 				2D16E6871FA4F8E400B85C8A /* Frameworks */,
 				BBD78D7AC51CEA395F1C20DB /* Pods */,
+				C764EF9032384987B8E57C66 /* Resources */,
 			);
 			indentWidth = 2;
 			sourceTree = "<group>";
@@ -95,6 +143,37 @@
 				5709B34CF0A7D63546082F79 /* Pods-Grocery_app.release.xcconfig */,
 			);
 			path = Pods;
+			sourceTree = "<group>";
+		};
+		C764EF9032384987B8E57C66 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				ECD63C66E49540F7B39EA12C /* Montserrat-LightItalic.ttf */,
+				9894F77C36AC48798A7CC19D /* Montserrat-Medium.ttf */,
+				9BC96496B12142448ECA1B95 /* Montserrat-BoldItalic.ttf */,
+				FBB7D7D395C54349B68BD363 /* Montserrat-Light.ttf */,
+				18FC5A9F6DB346E99085D601 /* Montserrat-ThinItalic.ttf */,
+				5D16FF4AA7CF45B9BFE934DA /* Montserrat-ExtraLight.ttf */,
+				CB464C590F3C4F9884BECE02 /* Montserrat-Thin.ttf */,
+				D5BDE55477114E57AD69142E /* Montserrat-Bold.ttf */,
+				04BCA558DA2D49E0922D9247 /* Montserrat-MediumItalic.ttf */,
+				E4DB8D511D1A402EA6F5B2E4 /* Montserrat-BlackItalic.ttf */,
+				423EE7E64BD64F2F9AA9D883 /* Montserrat-SemiBold.ttf */,
+				D9279BDA9DF646709B69F257 /* Montserrat-ExtraLightItalic.ttf */,
+				C8300E04B4244080BAB74E67 /* Montserrat-ExtraBold.ttf */,
+				1C1F0DD67A24439B8CBC446F /* Montserrat-Black.ttf */,
+				21059216F1BF41D7B628CB4E /* Montserrat-Regular.ttf */,
+				5B774D5A57E74AEE8A7F2410 /* Montserrat-Italic.ttf */,
+				D31995E197FB4B5BB22367B1 /* Montserrat-SemiBoldItalic.ttf */,
+				4C77F4E7B53C48D4BCAB8588 /* Montserrat-ExtraBoldItalic.ttf */,
+				FA10FB40090C4E9994D1B191 /* index.tsx */,
+				F16DBBAD2F4A41F9BD99381F /* cake.png */,
+				5D8891EF39F34FB4A92EE8FF /* splashIcon.png */,
+				9E160D5F490148909142B889 /* pizza.png */,
+				2AB117D00F4B4518A4054198 /* coffe.png */,
+			);
+			name = Resources;
+			path = "";
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -159,6 +238,30 @@
 			files = (
 				81AB9BB82411601600AC10FF /* LaunchScreen.storyboard in Resources */,
 				13B07FBF1A68108700A75B9A /* Images.xcassets in Resources */,
+				A3C978E3346C445C04B61569 /* PrivacyInfo.xcprivacy in Resources */,
+				2D354F0A330743D180145320 /* Montserrat-LightItalic.ttf in Resources */,
+				C7B9974BF70F46CCA8AD9C29 /* Montserrat-Medium.ttf in Resources */,
+				E21ED5F785A74943B5675920 /* Montserrat-BoldItalic.ttf in Resources */,
+				417CC8EBF92F44948A8754D8 /* Montserrat-Light.ttf in Resources */,
+				FB1DB0803D2941B18C33F5BD /* Montserrat-ThinItalic.ttf in Resources */,
+				42E487E2919A4AA5BDF059FD /* Montserrat-ExtraLight.ttf in Resources */,
+				8C722763490E4BB6BBC7AD80 /* Montserrat-Thin.ttf in Resources */,
+				216B1277297B4647B0830CD2 /* Montserrat-Bold.ttf in Resources */,
+				CF301331539C475A9772C0C3 /* Montserrat-MediumItalic.ttf in Resources */,
+				250E4BA087604D81986DFEB1 /* Montserrat-BlackItalic.ttf in Resources */,
+				5A6454547F8C4739866182AA /* Montserrat-SemiBold.ttf in Resources */,
+				3B17E14D4B3D4B3A9B05DA1B /* Montserrat-ExtraLightItalic.ttf in Resources */,
+				7EBEA6C342F14CD49F2DFB3B /* Montserrat-ExtraBold.ttf in Resources */,
+				DD81C0393D4347D8868311C7 /* Montserrat-Black.ttf in Resources */,
+				60E49DC369604664A487BE9A /* Montserrat-Regular.ttf in Resources */,
+				FA7A8C35B230424FAD570DC7 /* Montserrat-Italic.ttf in Resources */,
+				CF70D6F428EA4432BAFCF47B /* Montserrat-SemiBoldItalic.ttf in Resources */,
+				65DB917F75C54491BD9255A3 /* Montserrat-ExtraBoldItalic.ttf in Resources */,
+				8310A47B18F343D2AD7812A7 /* index.tsx in Resources */,
+				0550476585D34C22A12FB790 /* cake.png in Resources */,
+				4D7913093A1B46658A517A2C /* splashIcon.png in Resources */,
+				76C101DFC8BA4E5BB9FAC531 /* pizza.png in Resources */,
+				3024778129ED472B9F34AA69 /* coffe.png in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -370,6 +473,10 @@
 				);
 				MTL_ENABLE_DEBUG_INFO = YES;
 				ONLY_ACTIVE_ARCH = YES;
+				OTHER_CFLAGS = (
+					"$(inherited)",
+					"-DRCT_REMOVE_LEGACY_ARCH=1",
+				);
 				OTHER_CPLUSPLUSFLAGS = (
 					"$(OTHER_CFLAGS)",
 					"-DFOLLY_NO_CONFIG",
@@ -377,8 +484,13 @@
 					"-DFOLLY_USE_LIBCPP=1",
 					"-DFOLLY_CFG_NO_COROUTINES=1",
 					"-DFOLLY_HAVE_CLOCK_GETTIME=1",
+					"-DRCT_REMOVE_LEGACY_ARCH=1",
 				);
+				REACT_NATIVE_PATH = "${PODS_ROOT}/../../node_modules/react-native";
 				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) DEBUG";
+				SWIFT_ENABLE_EXPLICIT_MODULES = NO;
+				USE_HERMES = true;
 			};
 			name = Debug;
 		};
@@ -435,6 +547,10 @@
 					"\"$(inherited)\"",
 				);
 				MTL_ENABLE_DEBUG_INFO = NO;
+				OTHER_CFLAGS = (
+					"$(inherited)",
+					"-DRCT_REMOVE_LEGACY_ARCH=1",
+				);
 				OTHER_CPLUSPLUSFLAGS = (
 					"$(OTHER_CFLAGS)",
 					"-DFOLLY_NO_CONFIG",
@@ -442,8 +558,12 @@
 					"-DFOLLY_USE_LIBCPP=1",
 					"-DFOLLY_CFG_NO_COROUTINES=1",
 					"-DFOLLY_HAVE_CLOCK_GETTIME=1",
+					"-DRCT_REMOVE_LEGACY_ARCH=1",
 				);
+				REACT_NATIVE_PATH = "${PODS_ROOT}/../../node_modules/react-native";
 				SDKROOT = iphoneos;
+				SWIFT_ENABLE_EXPLICIT_MODULES = NO;
+				USE_HERMES = true;
 				VALIDATE_PRODUCT = YES;
 			};
 			name = Release;
